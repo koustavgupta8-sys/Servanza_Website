@@ -1,0 +1,1 @@
+// This component has been removed as part of reverting to the previous design
